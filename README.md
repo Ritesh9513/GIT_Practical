@@ -70,3 +70,6 @@ Then:
 - Check whether the average is at least 40.
 - Print the student's name and all subjects.
 - Store unique subject names in a set.
+
+
+This is branch Nitin 
