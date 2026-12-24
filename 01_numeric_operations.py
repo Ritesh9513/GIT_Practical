@@ -11,7 +11,7 @@ print("b =", b, "| type:", type(b))
 print("Addition:", a + b)
 print("Subtraction:", a - b)
 print("Multiplication:", a * b)
-print("Normal division:", a / b)       # Always returns a float
+print("Simple division:", a / b)       # Always returns a float
 
 print("Remainder / modulus:", a % b)
 
